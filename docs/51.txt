@@ -1,0 +1,36 @@
+Introducing the AI-Powered Insights Module
+This AI-powered insight is informational and not personalized financial advice. Results may vary, and your data is protected.
+This new tool is designed to help you better understand your finances by providing smart, personalized suggestions and recommendations—powered by artificial intelligence (AI).
+What Does This Mean for You?
+Personalized Suggestions:
+You’ll see recommendations that help you to use the app and our services better by recommending you N26 products that fit ‌your activity and financial needs.
+AI-Powered Recommendations:
+You’ll always see a label when a recommendation is AI-generated, so you know where the advice is coming from.
+You have complete authority
+over using this feature. It is up to you to enable or disable it whenever you want. If you change your mind, you can  withdraw your consent at any point.
+Privacy and Transparency:
+Your data is handled securely and only used to provide you with relevant recommendations. We are committed to keeping your information safe and private.
+How Does It Work?
+When you activate the AI-powered insights module, our system will analyze your account activity to offer you tailored suggestions.
+You can dismiss any suggestion you don’t find useful.
+If you want to stop receiving AI-powered recommendations, you can turn off the feature in the home tab of your app. Just scroll down the home screen to access the
+Customize
+button at the end of the page, then click into the
+AI Insights
+cell and deactivate the toggle.
+FAQs
+Can I turn off
+AI Insights
+?
+Yes! You can disable this feature or revoke your consent at any time in your N26 app settings. From the home tab of your app, scroll to the bottom >
+Customize
+> deactivate the
+AI Insights
+toggle.
+Is my data safe?
+Absolutely. Your data is used only to provide you with recommendations and is processed as described in our
+Privacy Policy
+(new tab)
+.
+How will I know if a suggestion is AI-generated?
+Every AI-powered recommendation will be clearly labeled.

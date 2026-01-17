@@ -1,0 +1,59 @@
+What are IBANs for Spaces subaccounts?
+Available to Premium customers with accounts opened in Europe excluding Italy, Spain and France.
+You can now assign IBANs to your Spaces! You can create
+up to 10 Spaces with IBANs in total.
+Spaces with IBANs enable you to:
+Make SEPA transfers directly from your Space
+Use your Space for direct debits
+Receive SEPA transfers to your Space
+Note: Incoming SEPA transfers must always be addressed to your name, not the name of the Space.
+How to add an IBAN to my existing Space?
+In the home screen, tap
+Finances
+Select the Space you want
+Tap
+Cards & IBAN
+Select
+Add an IBAN
+How to add an IBAN when creating a new Space?
+In the home screen, tap
+Finances
+Tap
+New Space
+Tap
+Bills and payments
+Give your Space a name and picture
+Tap
+Agree and create Space
+How to make outgoing SEPA transfer from my IBAN assigned Space?
+In the home screen, tap
+Finances
+Select the Space from which you want to initiate the transfer
+Tap
+Send money
+Select
+Bank transfer
+From here,
+create a SEPA transfer as usual
+.
+How to delete an IBAN from my Space?
+In order to delete the IBAN of your Space it’s necessary to delete the whole Space. It’s not possible to only delete the IBAN. To delete an IBAN assigned Space:
+In the home screen, tap on Finances
+Select the Space with an IBAN you wish to delete
+At the top right corner, tap the cog-icon
+Tap
+Empty and delete space
+Select the Space/main account where your funds will be moved to
+Tap
+Delete
+Good to know:
+Shared Spaces
+cannot have IBANs assigned to them.
+IBANs limits:
+You can assign up to 10 Spaces their own unique IBAN (10 in total, not at a time). Once you've created IBAN assigned Spaces, a 24-hour time limit will prevent you from creating more IBAN assigned Spaces.
+Bouncing direct debits:
+If you don’t have enough funds to cover a direct debit, the transfer will get rejected and a fee charged to your main account.
+Space IBAN & BIC:
+You can view each Space’s IBAN, which you can then use to receive credit transfers and pay for your direct debits. To do this simply login to the mobile or web app, go to
+Finances
+and select the Space you wish to view the IBAN details of. Open the settings in the top right corner where you can see the IBAN and BIC at the top of the screen.

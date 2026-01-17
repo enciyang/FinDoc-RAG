@@ -1,0 +1,81 @@
+N26 SIM - Pricelist
+Voice, SMS, Data
+Voice Flat / SMS flat and mobile Data (GB) are included for the following countries:
+Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Rumania, Slovakia, Slovenia, Spain, Sweden
+Wi-Fi Calling and messaging
+App-based calls (e.g. WhatsApp, FaceTime)
+Calls made through apps like WhatsApp, FaceTime, or Signal use the internet instead of your mobile connection. Because these apps don’t use our mobile or VoWiFi service,
+we don’t charge you for these calls
+.
+You can make app-based calls over
+Wi-Fi or mobile data
+:
+If you're connected to Wi-Fi, there's
+no charge
+.
+If you're using mobile data,
+your data usage will apply
+.
+VoWiFi (Voice over Wi-Fi)
+Voice over Wi-Fi (VoWiFi) lets you make regular mobile calls or send SMS over a Wi-Fi network when your
+mobile signal is weak or unavailable
+. These calls go through our mobile service and are
+charged like regular mobile usage
+.
+If you're in the EU/EEA (outside Germany), or calling from Germany to another EU/EEA country:
+Calls:
+0.22€ per minute
+SMS:
+0.07€ per message
+Outgoing Calls and SMS
+From DE, EU/EEA, Group 1 to Group 1
+Call priced at 0,48€ per minute.
+SMS priced at 0,30€ per SMS.
+From DE, EU/EEA, Group 1 to Group 2
+Call priced at 0,83€ per minute.
+SMS priced at 0,39€ per SMS.
+From DE, EU/EEA, Group 1 to Group 3
+Call priced at 2,99€ per minute.
+SMS priced at 0,65€ per SMS.
+From Group 1 to DE, EU/EEA
+Call priced at 0,48€ per minute.
+SMS priced at 0,30€ per SMS.
+From Group 2 to DE, EU/EEA, Group 1, Group 2
+Call priced at 0,83€ per minute.
+SMS priced at 0,39€ per SMS.
+From Group 2 to Group 3
+Call priced at 2,99€ per minute.
+SMS priced at 0,65€ per SMS.
+From Group 3 to DE, EU/EEA, Group 1, Group 2, Group 3
+Call priced at 2,99€ per minute.
+SMS priced at 0,65€ per SMS.
+Incoming Calls and SMS
+Received in Group 1
+Incoming calls priced at 0,48€ per minute.
+Incoming SMS priced at 0,00€ per SMS.
+Received in Group 2
+Incoming calls priced at 0,83€ per minute.
+Incoming SMS priced at 0,00€ per SMS.
+Received in Group 3
+Incoming calls priced at 2,99€ per minute.
+Incoming SMS priced at 0,00€ per SMS.
+Call Forwarding
+To EU/EEA: 0,22€ per minute
+To Group 1: 0,48€ per minute
+To Group 2: 0,83€ per minute
+To Group 3: 2,99€ per minute
+Groups
+EU/EEA
+Germany, Belgium, Bulgaria, Denmark, Estonia, Finland, France, Greece, Iceland, Ireland, Italy, Croatia, Latvia, Liechzenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Austria, Poland, Portugal, Rumania, Sweden, Slovakia, Slovenia, Czechia, Hungary, Cyprus, Spain.
+Group 1
+Åland Islands, Albania, Anguilla, Antigua, Aruba, Barbados, Bermuda, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Bouvet Island, Canada, Cayman Islands, Democratic Republic of Congo, Curaçao, Dominica, Dominican Republic, French Guiana, French Southern Territories, Ghana, Gibraltar, Grenada, Guadeloupe, Guernsey, Haiti, Isle of Man, Israel, Jamaica, Jersey, Kenya, North Macedonia, Martinique, Mayotte, Mexico, Monaco, Netherlands Antilles, Puerto Rico, Réunion, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), San Marino, Serbia, South Africa, Svalbard and Jan Mayen, Switzerland, Trinidad and Tobago, Turkey, Turks and Caicos Islands Vatican City, United Kingdom, United States of America, United States Minor Outlying Islands, British Virgin Islands.
+Group 2
+Australia, Bangladesh, Bahrain, Bolivia, Brazil, Chile, China, Costa Rica, Ecuador, Egypt, El Salvador, Fiji, Guatemala, Guyana, Heard and McDonald Islands, Honduras, Hong Kong, India, Indonesia, Iraq, Japan, Jordan, Cambodia, Qatar, Cocos (Keeling) Islands, Colombia, South Korea, Kuwait, Macau, Malaysia, Morocco, New Zealand, Nicaragua, Oman, Pakistan, Panama, Peru, Philippines, Pitcairn Island, Saudi Arabia, Singapore, Sri Lanka, Suriname, Taiwan, Thailand, Tunisia, United Arab Emirates, Uruguay, Venezuela, Vietnam, Christmas Island.
+Group 3
+Afghanistan, Algeria, American Samoa, Andorra, Angola, Antarctica, Armenia, Ascension Island, Azerbaijan, Bahamas, Belarus, Belize, Benin, Bhutan, Botswana, British Indian Ocean Territory (Diego Garcia), Brunei Darussalam, Burkina Faso, Burundi, Cameroon, Cape Verde, Central African Republic, Chad, Comoros, Congo, Cook Islands, Côte d'Ivoire, Diego Garcia, Djibouti, East Timor, Equatorial Guinea, Eritrea, Ethiopia, Falkland Islands (Malvinas), Faroe Islands, French Polynesia, Gabon, Gambia, Georgia, Greenland, Guam, Guinea, Guinea-Bissau, Kazakhstan, Kiribati, Kyrgyz Republic, Lao People's Democratic Republic, Lebanon, Lesotho, Liberia, Libya Madagascar, Malawi, Maldives, Mali, Marshall Islands, Mauritania, Mauritius, Federated States of Micronesia, Republic of Moldova, Mongolia, Montenegro, Montserrat, Mozambique, Namibia, Nauru, Nepal, New Caledonia, Niger, Nigeria, Niue, Norfolk Island, Northern Mariana Islands, Palau, Palestine, Papua New Guinea, Paraguay, Rwanda, Saint Helena, Ascension Island and Tristan da Cunha, Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Samoa, São Tomé and Príncipe, Senegal, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Solomon Islands, Somalia, South Georgia and the South Sandwich Islands, South Sudan, Sudan, Swaziland, Tajikistan, Tanzania, Togo, Tokelau, Tonga, Turkmenistan, Tuvalu, Uganda, Uzbekistan, Vanuatu, Venezuela, U.S. Virgin Islands, Wallis and Futuna, Western Sahara, Zambia, Zimbabwe.
+Ready to see all the details?
+Click here
+(new tab)
+for our
+complete N26 SIM price list
+, covering calls, SMS, data, and more,

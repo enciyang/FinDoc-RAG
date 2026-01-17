@@ -1,0 +1,112 @@
+How to pair or unpair my smartphone to my account?
+If you have an iPhone, often the email app may not work properly with our Pairing links. We suggest opening your email in a Safari tab, open the recent email from us and click the link from here.
+To use your N26 account, you need one of the following smartphones:
+iPhone 8 or newer, with at least iOS 16 installed
+An Android smartphone, with Android 9.0 or newer installed
+Note that some manufacturers are banned from using Android and Google services. Even if the operating system on their smartphones is based on Android (such as Amazon Fire, Oxygen OS, etc.) they might not be compatible with the N26 app. Always check with the manufacturer.
+Remember: you can only pair one smartphone per N26 account.
+When do I need to pair my smartphone?
+You'll need to pair your smartphone when you create an N26 account for the first time or when you get a new device.
+If your phone number has changed and you have a new sim-card but you’re still using the same smartphone, there is no need to pair your device. You can refer to this
+article
+to update your phone number.
+How do I pair my smartphone to my N26 account?
+In some cases, we may have to carry out some additional checks to ensure that the person requesting the pairing of a new device is the account owner. For this reason, the waiting time of this process might be a little longer than usual. Please keep in mind that during this period, your N26 card remains active, and you'll also be able to access your WebApp to check the status of your account, by simply requesting an authentication code via SMS when logging in.
+If
+Keyless
+is available to you, then simply log into a new device by entering your registered email address and password. You'll then have to go through the biometric face scan using your mobile device. Once successful, you'll have full access to your account.
+If you've opted not to use
+Keyless
+or are not eligible yet, then we may need to carry out some additional checks to ensure that the person requesting access to the account is the account owner.
+Remember that if you change your SIM card but keep using the same smartphone, you don’t need to pair or unpair your device.
+Pairing a new smartphone when no smartphone is currently paired
+On your new smartphone, login to the N26 app with your email and password: a “Verify your login” screen will appear with a warning before receiving the login code by SMS. Press “Continue”
+Confirm your login with the code you just received by SMS
+The “Pair the phone” screen will show: press “Continue”. A reminder of what is needed will appear:
+Access to your email from this device,
+Your confirmation PIN,
+Mobile data reception to receive the SMS
+Press “Pair device now”
+Do not close the N26 app and switch to your email client. Open the email you just received from us and click the “Confirm” link towards the end of the email
+You will be redirected to the N26 app: click on “Continue”
+You will receive a new 4-digit code by SMS: enter it in the N26 app.
+When you receive the SMS with the code, remember not to close the N26 app or the verification will fail.
+Enter your Confirmation PIN
+If
+Keyless
+is available to you, then simply log into a new device by entering your registered email address and password. You'll then have to go through the biometric face scan using your mobile device. Once successful, you'll have full access to your account.
+If you've opted not to use
+Keyless
+or are not eligible yet, then we may need to carry out some additional checks to ensure that the person requesting access to the account is the account owner.
+Your new smartphone is paired to your account. If you want to log in faster, you can activate the “Biometric Authentication” in the N26 app: tap on your initials →
+Settings
+→
+Security
+→
+Log in faster
+.
+Pairing a new smartphone when the old smartphone is still paired
+On your new smartphone, log into the N26 app with your email and password. You'll receive a 6-digit code by SMS to authorize the login.
+Once logged in your N26 app, tap on your initials at the top right-hand corner.
+Under Settings → Security, choose “Pair a new device” and follow the steps.
+You'll receive an SMS with a 4-digit code for pairing the smartphone to the account: enter it in the N26 app.
+Enter your Confirmation PIN when prompted.
+If
+Keyless
+is available to you, then simply log into a new device by entering your registered email address and password. You'll then have to go through the biometric face scan using your mobile device. Once successful, you'll have full access to your account.
+If you've opted not to use
+Keyless
+or are not eligible yet, then we may need to carry out some additional checks to ensure that the person requesting access to the account is the account owner.
+Your new smartphone is paired to your account. If you want to log in faster, you can activate the “Biometric Authentication” in the N26 app: go to your initials →
+Settings
+→
+Security
+→
+Log in faster.
+Pairing a new smartphone if you have a new phone number
+If you have a new phone number and no access to your old paired smartphone, you can still pair your new device via our fallback process:
+Log into your N26 app with your email address & password.
+You’ll be presented with options to confirm your login; at the bottom of each screen you have the option to select
+try another way.
+Tap this option twice to reach the third option -
+Use pairing instead of SMS.
+To complete the process, you will need:
+Access to your registered email address. We'll send you an email confirmation link, you must be able to open this link from the same device
+Within the app, you will need to take a photo and short video to upload to us
+If you've opened your account in Germany, or your ID document is only supported via video verification, you will also need to take a photo of your ID document. You can check the required form of verification for your ID via the lists on this
+page
+.
+Once the pairing documents have been submitted you should receive the result within 20 minutes during business hours. If you submit outside business hours, then it can take up to 12 hours to receive the result.
+If
+Keyless
+is available to you, then simply log into a new device by entering your registered email address and password. You'll then have to go through the biometric face scan using your mobile device. Once successful, you'll have full access to your account.
+If you've opted not to use
+Keyless
+or are not eligible yet, then we may need to carry out some additional checks to ensure that the person requesting access to the account is the account owner.
+After your pairing is completed successfully, you can refer to this
+article
+to update your phone number.
+How do I unpair my smartphone?
+If you unpair your phone, you'll need to re-pair a new phone to be able to enjoy N26 to the fullest.
+On your smartphone
+Login to the N26 app
+Tap on your initials at the top right hand corner
+Under Settings → Security, choose “Unpair phone” and follow the steps
+Enter your Confirmation PIN when prompted
+Your phone and your N26 account are no longer paired.
+On the N26 WebApp
+Open the
+WebApp
+(new tab)
+Click on
+My Account
+in the upper right corner
+Under
+Settings
+, click on
+Security
+Click on
+Unpair Phone
+and follow the steps
+Enter your Confirmation PIN when prompted
+Your phone and your N26 account are no longer paired.

@@ -1,0 +1,43 @@
+What is Cash26?
+Available for accounts opened in Spain, Germany, and Austria.
+Cash26 lets you deposit and withdraw money at thousands of retail stores by generating a scannable barcode right in your N26 app––no debit card or ATM required! Just head to one of our Cash26 partner stores, generate your barcode in the N26 app, show it to the cashier to scan, and complete your transaction in-store––it’s that simple. Plus, you don’t have to buy anything in the store to make a withdrawal or deposit cash with Cash26. Cash26 is available in:
+13.037 participating REWE, Penny, dm, real, Budni, Ludwig, Eckert, ON, Adam’s, OMV, NKD, Barbarino or Rossmann stores in Germany
+2.873 participating dm, Billa, Billa Plus, NKD, and PENNY Austria stores in Austria
+1,605 participating BonPreu, Condis, Grupo MAS, Supermercados El Jamon, La Despensa, Cash Ecofamilia and Gadisa supermarkets in Spain
+For a step-by-step guide to making deposits and withdrawals with CASH26, check out this article.
+Cash26 features
+Make cash deposits
+You can deposit cash at the cashier of any Cash26 partner store. Keep in mind that
+your barcode will only be valid for 10 minutes
+. After that, your barcode will expire and you'll have to generate a new one.
+The money should appear instantly in the account
+How much cash can you deposit with Cash26?
+The
+minimum
+Cash26 deposit is
+€50
+per transaction
+The maximum Cash26 deposit is €999 for a Calendar day. There is also a Monthly deposit limit of
+€8.000
+Regardless of your deposit amount, you’ll be charged a
+transaction fee of 1.5%
+on the total amount.
+There also is a combined limit for withdrawals and deposits of 999€ per 24 hour.
+Withdraw cash without your N26 card
+As soon as you generate the Cash26 barcode in your N26 app, the withdrawal amount will be deducted from your account balance immediately.
+If you change your mind and decide not to complete your Cash26 withdrawal, simply delete your
+barcode. The money will be added back to your account balance right away.
+How much cash can you withdraw with CASH26?
+The Cash26
+withdrawal limit
+is
+€200
+per transaction, and you can withdraw
+up to €900
+in any 24-hour period. There’s no minimum amount for Cash26 withdrawals.
+Cash26 withdrawals are
+free of charge charge
+except for customers with an
+N26 Flex account
+where a fee of €2 applies for each withdrawal.
+There also is a combined limit for withdrawals and deposits of 999€ per 24 hour.

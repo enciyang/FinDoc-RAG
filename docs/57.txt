@@ -1,0 +1,30 @@
+How to use Garmin Pay?
+Applies to all the markets in which N26 is available (except Italy).
+Garmin Pay is a contactless payment solution that allows you to pay with your Garmin watches and use your N26 card at physical stores.
+How to add my card to Garmin Pay?
+Follow these steps to add your N26 card to Garmin Pay
+Go to your
+Garmin Connect app
+, and go to the
+Garmin Pay
+section
+Create a passcode and accept the Terms and Conditions
+Enter your card details
+The app will will send  you back to the N26 app to confirm adding the N26 card to Garmin Pay
+Return to the Garmin wallet app to complete the setup, you will be able to see your N26 card
+Now you are all set.
+How to pay with Garmin Pay?
+Access the wallet on the watch with a swipe or by pressing a button
+Enter your passcode
+Payment will be with last card used – a different card can be selected if desired
+Hold the watch near the reader
+Please note that depending on the Garmin Watch that you have, these steps may differ.
+Type of devices that supports Garmin Pay:
+Please refer to this
+website
+(new tab)
+to check if your Watch is compatible with Garmin Pay.
+Good to know:
+When paying take into account that the passcode is required every 24 hours or if the watch is taken off.
+The card is available for 60 seconds for payments – after payment or after 60 seconds, the wallet will close and return to watch face
+The wallet will be locked If you incorrectly enter your password  3 times. Thus, you will have to change your password.

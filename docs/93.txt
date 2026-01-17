@@ -1,0 +1,29 @@
+How to use the Income Sorter?
+With the income sorter you can automatically funnel incoming money into your Spaces. This feature only applies to incoming SEPA transfers (no incoming MoneyBeams or card refunds). You can choose any proportion of the incoming funds to be automatically sorted:
+In the home screen, tap on
+Finances
+Tap
+Automations
+Tap
+Income Sorter
+Once you enable it, determine which incoming SEPA amounts you want to apply the Income Sorter to, under
+For incomes above
+Next, decide where the money would go. You can choose any proportion. And you're free to determine the amount in terms of percentages or fixed amounts
+Tap
+Confirm
+Alternatively, you can enable and disable the Income Sorter by first going to Space:
+In the home screen, tap on
+Finances
+Select the preferred Space and tap
+Manage
+Tap
+Income Sorter
+What more can I do with my Spaces?
+How can I
+assign an IBAN to my Space?
+How can I
+assign an N26 card to my Space?
+How can I set orders between my Spaces (including my main account) with
+Rules?
+How can I automatically round up any card payment and transfer the difference to my Space with
+Round-Ups?

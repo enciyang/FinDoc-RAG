@@ -1,0 +1,39 @@
+How to use Samsung Wallet?
+Available in Denmark, Finland, France, Germany, Liechtenstein, Norway, Spain, Sweden and Switzerland
+Samsung Wallet is a mobile payment solution that will allow you to pay with your Samsung Phones and Watches while using your N26 card.
+How to add my card to Samsung Wallet?
+Follow these steps to add your N26 card to Samsung Pay
+Login to your N26 account, go to
+Cards
+, and select the card you want to add.
+Select
+Mobile & online wallets.
+Tap on Set up the Samsung Wallet
+Confirm your details and T&C.
+In alternative:
+Go to your
+Samsung Wallet
+app.
+Add your card details manually.
+Accept the Terms and conditions.
+It will redirect you to the N26 app to confirm adding the N26 card to Samsung Wallet.
+Return to the Samsung Wallet app to complete the setup, you will be able to see your N26 card.
+How to pay with Samsung Wallet?
+Open the Samsung wallet on your phone.
+Tap the
+Quick Access/All
+tab, and select your preferred card. Tap again, and then choose your desired security option, such as entering your Samsung Wallet PIN or fingerprints.
+Enter the required security information or simply place your finger on your phone's fingerprint scanner.
+Hold the back of the phone up to the contactless terminal.
+Is Samsung Wallet secure?
+Totally! Samsung Wallet transactions are authorized with a PIN or fingerprint. Samsung Wallet hides your personal information and credit card numbers from merchants and requires you to sign in to your device. This is a secure way to pay, making it more difficult for scammers to steal your card information.
+Which devices are compatible with Samsung Wallet?
+Please refer to this
+website
+(new tab)
+to check if your device is compatible.
+Good to know:
+After repeated failures to authorize a payment, Samsung Wallet will erase all card data.
+Samsung Wallet uses NFC technology on supported devices, making it work with nearly all current payment terminals.
+When performing a factory data reset, all payment information in Samsung Wallet will be deleted
+Note that this is only available for Android Users.

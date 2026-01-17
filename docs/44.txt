@@ -1,0 +1,26 @@
+Can I download the N26 app on my smartphone?
+Any app version can be used for 180 days since its release. Within this period, newer versions will be available. Please always upgrade to the newest version for a seamless customer experience. You can check and download the latest version of the N26 app from the Apple
+App Store
+(new tab)
+or the
+Google Play Store
+(new tab)
+.
+Please be aware, there are minimum requirements for all phones to ensure proper usage. These requirements are listed below:
+iOS:
+Model
+iPhone 8 and later
+iOS 16 or above
+You can find your iOS version under
+Settings
+>
+General
+>
+Informations
+Android:
+Android 9 or above.
+You can find your Android version under
+Settings
+>
+About your device
+Native support of Google Services

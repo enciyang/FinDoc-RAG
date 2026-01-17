@@ -1,0 +1,26 @@
+What are Instant transfers?
+All N26 customers have the ability to send Instant SEPA transfers. Unlike regular SEPA transfers which are processed within two business days, instant transfers are sent and received within seconds.
+How to make an instant transfer?
+From the Home screen of your app or WebApp select
+Send money
+Select a recipient from the contact list
+Enter the amount and select Continue
+Enter an optional reference text and select Continue
+Choose to send it as an Instant Bank Transfer or Standard Bank Transfer
+Enter your confirmation PIN
+Confirm the transfer on the review screen.
+The transfer will be processed and received within approximately 10 seconds
+Please note:
+if the recipient’s bank isn't part of the SCT Instant Scheme, you won’t have the option to send an instant transfer.
+Regular SEPA-transfers
+take up to 2 working days.
+How much do instant transfers cost?
+Instant transfers are
+free of charge
+for all customers.
+Instant Payment notifications
+When you send money with an instant payment solution (with an Instant SEPA transfer, MoneyBeam, or Bizum (in Spain only), you’ll receive a notification as soon as the beneficiary’s bank confirms that the funds have arrived in their account. If we don’t receive this confirmation within 10 seconds, your transfer will be automatically canceled, and the money will be restored to your N26 account. This also applies to standing orders and future-dated Instant Transfers.
+Good to know
+The default limit for Instant transfers is 10,000€ per 24h but
+you can change it at any time.
+If you’re paying a good or service via instant bank transfer, always make sure to check the receiver’s details and credentials before confirming the transaction. It is always best to be vigilant against scams.

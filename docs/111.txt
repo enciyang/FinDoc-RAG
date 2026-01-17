@@ -1,0 +1,10 @@
+What to do if my N26 IBAN is not accepted?
+Your IBAN includes the 2 digit country code (e.g. DE), a two-digit check number, the eight-digit bank sort code, and your ten-digit account number. For example:
+DE XX 10011001 26XXXXXXXX
+.
+The participating countries of the SEPA area (Single Euro Payments Area) have agreed on the IBAN system in order to simplify national and international payments, and to reduce the risk of error in the communication and processing of transactions.
+Merchants or employers who do not accept IBANs from other member states of the European Economic Area are violating European law as of 1 February 2016 (Article 9 of
+Regulation No 260/2012
+(new tab)
+).
+If you are ever affected by IBAN discrimination, please contact your relevant national authority directly and notify them. Provide your contact details, the name of the merchant or company that didn’t accept your IBAN, as well as a brief description of the incident (including a screenshot of the rejection or other documentation of your communication with them).

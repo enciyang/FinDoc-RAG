@@ -1,0 +1,37 @@
+How long does a bank transfer take?
+Incoming
+SEPA instant transfers
+to N26 accounts are
+instant
+, as long as they are sent from a bank that supports instant credit transfers.
+Incoming
+regular
+SEPA transfers
+arrive within a maximum of
+2 working days
+. Keep in mind that if a transfer is made just before a weekend or holiday, the time frame will be extended to a maximum of
+3 working days
+.
+Incoming
+SWIFT transfers
+take up to 4 working days to arrive.  This happens because SWIFT payments can go through several intermediary banks, and the processing time can vary based on the sending bank, time zones, and public holidays. If the transfer hasn't arrived after 4 business days, we recommend contacting the sending bank to track it.
+Outgoing SEPA instant transfers arrive instantly.
+Regular outgoing SEPA transfers take up to 2 working days.
+Depending on the currency, outgoing foreign currency transfers may take up to 10 working days.
+Outgoing SWIFT transfers are not supported.
+What’s a “banking day”?
+One
+banking
+day is equivalent to two
+working
+days due to the opening hours of the banks involved. Any weekday that is not a holiday is considered a working day.
+My transfer hasn’t arrived — where is it?
+So what if you’ve factored in all of the above, and the transfer still hasn’t come through? In such cases,
+only the issuing bank can launch an internal investigation.
+Unfortunately at N26, we can’t investigate incoming transfers, only outgoing ones. But you can still consult this list of potential
+reasons why a transfer might fail
+.
+Instant Payment notifications
+When you send money with an instant payment solution (with an Instant SEPA transfer, MoneyBeam, or Bizum (in Spain only), you’ll receive a notification as soon as the beneficiary’s bank confirms that the funds have arrived in their account. If we don’t receive this confirmation within 10 seconds, your transfer will be automatically canceled, and the money will be restored to your N26 account. This also applies to standing orders and future-dated Instant Transfers.
+Note:
+With the new “Verification of Payee” service, banks check if your IBAN matches your full legal name. To avoid issues with incoming transfers, always give senders your correct IBAN and full legal name.

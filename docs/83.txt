@@ -1,0 +1,49 @@
+How to create Spaces?
+In the home screen, tap
+Finances
+Tap
+New Space
+Choose a specific purpose for that Space, or
+Create now, decide later
+Give your Space a name and picture
+How can I move money via drag and drop?
+Hold down on your Main Account or another Space
+Then drag and drop into the Space you wish to move money to
+You can then confirm the amount and the balance is updated right away
+How can I block transfers from my Space?
+You can lock and unlock a Space at any time. So long as your Space is locked, you can still transfer money to it, but not from it.
+Open the Space you wish to lock/unlock
+Tap the settings icon in the top right corner
+Toggle the switch for
+Block transfers to main account or other Spaces
+Enter your confirmation PIN
+The Space will be immediately locked (or unlocked)
+How can I hide my Space balance from my main account balance?
+Open the Space you wish to hide the balance for
+Tap the settings icon in the top right corner
+Tap
+Hide space balance
+How can I download a balance statement of my Space?
+Open the Space for which you need the balance statement
+Tap the settings icon in the top right corner
+Tap
+Balance Statements
+What more can I do with my Spaces?
+How can I assign an IBAN to my Spaces?
+How can I assign an N26 card to my Spaces?
+How can I set orders between my Spaces (including my main account) with Rules?
+How can I automatically transfer any proportion of my incoming transfers to my Spaces with the Income Sorter?
+How can I automatically round up any card payment and transfer the difference to my Space with
+Round-Ups?
+To delete a Space:
+In the home screen, tap
+Finances
+Tap the Space you want to delete
+Tap the settings icon at the top right corner
+Tap
+Delete Space,
+or
+Empty and delete Space
+Confirm by tapping
+Delete
+When deleting a Space, the remaining money will automatically be transferred to your main account.

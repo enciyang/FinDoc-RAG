@@ -1,0 +1,18 @@
+Why is my transfer still pending in the N26 app?
+You’ll need your Confirmation PIN to finalize all transfers whether
+MoneyBeam
+, standing orders, or
+CASH26
+. Your transfer will remain pending until you either
+Confirm
+or
+Cancel
+it via push message in the app.
+Your Confirmation PIN differs from your
+card PIN
+but you can use the same number for both. You’ll be asked to choose your Confirmation PIN after
+connecting your smartphone
+(whereas you select a card PIN after activating your card).
+If you enter your Confirmation PIN incorrectly 6 times in a row, your PIN will be blocked for security reasons. You can restore your PIN by
+changing it
+in the app.

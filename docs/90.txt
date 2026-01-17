@@ -1,0 +1,23 @@
+How to leave Shared Spaces?
+The creator of a Shared Space is the owner and can remove any participant from the Shared Space at any time. The participant is also free to leave the Shared Space at any time.
+How to remove a participant as the owner:
+In the home screen, tap on
+Finances
+Select the Shared Space you have in mind
+Tap the settings-icon at the top right corner and scroll down to the list of participants.
+iOS: Tap the arrow next to the participant.
+Android: Tap the participant's name.
+Tap
+Revoke power of attorney
+Confirm the notification on the next screen.
+How to leave a Shared Space as a participant:
+In the home screen, tap on
+Spaces
+Select the Shared Space you have in mind
+Tap on the settings in the top right corner
+Scroll down and tap
+Leave Space
+Learn more about Shared Spaces:
+What are Shared Spaces?
+How to Create a Shared Space?
+How are Shared Spaces legally structured?

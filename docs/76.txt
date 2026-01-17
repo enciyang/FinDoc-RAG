@@ -1,0 +1,42 @@
+N26 Instant Savings - FAQs
+N26 Instant Savings accounts can’t be shared with other N26 customers
+The interest rates offered to customers may vary depending on the promotional campaign. It is important to keep in mind that the terms and conditions of each promotion will determine eligibility. Not all customers will qualify for every promotional offer. Be sure to review the terms and conditions of your account to determine if a particular campaign is applicable to you.
+How and when is my interest paid?
+The interest you earn is paid out automatically into your savings account on the first day of the following month.
+How is my interest calculated?
+Interest is calculated daily (30/365), using the end of day balance. For example, for a Smart account, if there are 30 days in a month and your balance is €10.000 for the whole month, you will earn €13,97 (10.000 x 1,3% x 30/365) at the end of the month. These percentages are used for demonstration reasons only and may not be the actual rate
+Can N26 change the interest rate?
+Yes, N26 may change your interest rate based on the market situation. If we change your interest rate, we’ll send you a notification informing you of the change which will take immediate effect.
+What are account limits?
+There are no limits on deposits or withdrawals, and there is no limit on the amount that you can earn interest on. The more you save, the more you’ll earn.
+Why am I asked about the source of the funds?
+We ask this to get a better understanding of how you’d like to use your savings account.
+Why am I asked how much I intend to deposit?
+We ask for this to get a better understanding of how you’d like to use your savings account. If you’re unsure, or think it might change over time, don’t worry. It’s just for us to get an idea.
+What is the risk level of the product?
+The interest you earn depends on the amount of your deposits. Any earned interest is paid on your account on the first day of the following month. Further, your deposits at N26 are protected under the German Deposit Protection Scheme for up to €100,000. This refers to your total deposits on your N26 account.
+How to interpret the interest rate "p.a."?
+The abbreviation "p.a." stands for "per annum" and indicates that the applicable interest rate is calculated over a period of 12 months. For example, if the interest rate is 1,7% p.a. and you deposit €1,000 on your Instant Savings account, you'll have €1,017 after one year.
+Am I eligible for N26 Instant Savings?
+If you see the option to sign up for N26 Instant Savings in the mobile app, you’re eligible! You’ll need:
+The latest version of the N26 App
+An N26 personal account or business account with a Standard or Premium membership (Smart, YOU, Metal)
+A German IBAN (beginning with DE)
+Our T&Cs in one of the following countries: Austria, Netherlands, Ireland, Portugal, Slovenia, Greece, Belgium, Finland, Slovakia, Luxembourg, Estonia, Latvia, and Lithuania
+A legal address in one of the following countries: Austria, Netherlands, Ireland, Portugal, Slovenia, Greece, Belgium, Finland, Slovakia, Luxembourg, Estonia, Latvia, and Lithuania
+Please note:
+To benefit from this offer, you’ll need to open an N26 account. After that, you may open a separate N26 Instant Savings account to earn interest alongside everyday banking. Please note that you’ll only be able to open an N26 Instant Savings account if you meet the eligibility requirements. Interest is earned only on funds held in your Instant Savings account.
+Why can't I find N26 Instant Savings in my app?
+If you can’t find the option to sign up for N26 Instant Savings in the finances section of the app, you’re currently not eligible. Bear in mind that it can take up to 5 working days for us to verify your tax ID. You can check our eligibility criteria in the
+dedicated article
+.
+Do I need to provide a Tax ID, and will I receive any tax-related documents?
+Customers who has a N26 account opened in Austria or the rest of Europe do not need a Tax ID to open an Instant Savings account, as taxes are not withheld. However, N26 should have a Tax ID on record. Meaning, you are not eligible for withholding taxes since you are not considered a resident of Germany.
+Therefore, if you need tax-related documents, you can always download the balance statement from your savings account. it will provide you with an overview of your earnings and confirm that no taxes were withheld by N26.
+Can I open or share an Instant Savings account with another N26 customer?
+No, it’s not possible to share an Instant Savings account with any other N26 customer. Instant Savings accounts are individual accounts and cannot be shared or jointly managed, even if you have an N26 joint account with someone else.
+Can I sign up for N26 Instant Savings if I'm tax-liable in the U.S.?
+Yes, this product is now available also for all the customers who are liable for paying taxes in the United States. N26 will collect their data and report them to United States Department of Treasury and the Internal Revenue Service, as required by
+FATCA
+(new tab)
+.

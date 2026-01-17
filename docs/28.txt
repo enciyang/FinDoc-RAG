@@ -1,0 +1,24 @@
+How to change your password?
+You can update your password in the app as follows:
+Login the app
+In the top right corner, tap on your initials
+Tap on
+Security
+Tap
+Change password
+Enter your current password, choose a new password and confirm again with the new password
+Tap
+Save
+How to reset my password, if I forgot it?
+If you forgot your password and can’t login anymore, you can also reset is as follows:
+Open the login screen in the mobile app or the
+web app
+(new tab)
+Tap (or klick)
+Forgot?
+You’ll receive an email to your registered email address with instructions
+Follow the instructions to reset your password
+How to choose a strong password?
+We only accept passwords that are considered robust by our algorithm. However, we recommend using a ‘passphrase’ rather than just a pass-word. It should be hard to guess, but easy for you to remember.
+In case your password is not accepted by our system, try adding more special characters, numbers and vary between uppercase and lowercase letters.
+If you enter your password incorrectly six times in a row, you’ll be temporarily blocked from your account. If this happens, try logging in again after 30 minutes.

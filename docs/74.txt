@@ -1,0 +1,65 @@
+How N26 Crypto works
+The market for crypto assets and the purchase of crypto assets constitute a high risk. Crypto assets are subject to high fluctuations in value, and there is no real underlying asset. Declines in value or a rapid, complete loss of the money spent are possible at any time. Past performance is not a reliable indicator of future performance.
+The values depicted above are fictional and for illustrative purposes only. The statements and illustrations do not constitute investment advice.
+N26 Crypto is powered by Bitpanda Asset Management GmbH (HRB 121696), licensed by the German Federal Financial Supervisory Authority and located at Friedrich-Ebert-Anlage 36, 60325 Frankfurt, Germany.
+Manage and monitor both cash and crypto in one place—from your N26 app. No need to download a new app or make a new account to start trading crypto, just scroll down from your bank account to check it out.
+How to use N26 Crypto in your N26 app?
+You can buy, sell and swap coins easily in the N26 app, to do so:
+Tap the
+Finances
+or
+Investments
+tab and scroll to
+Crypto
+Search or choose a coin from the list
+Enter the amount you wish to buy, sell, or swap
+Then tap
+Buy now, Sell now,
+or
+Swap now.
+Why don’t I see N26 Crypto in my app?
+If you don’t see N26 Crypto in your app now, check back in several weeks. To access N26 Crypto, always make sure your N26 app is fully up to date.
+N26 Crypto Fees
+Buying crypto doesn’t need to be costly. You only need €1 to get started and with N26 Crypto, you’ll pay
+1.5% in fees on Bitcoin,
+2.5% on other cryptocurrencies
+and
+3.5% on low-liquidity coins.
+With a Metal account
+, you get a discount on trading fees — pay
+1% for Bitcoin
+and
+2% for other coins
+. Metal plans also come with a Mastercard made of stainless steel, comprehensive travel and tech insurance, and dedicated customer support via phone 7 days a week.
+The N26 Metal crypto fee discounts only apply to trading amounts up to €5,000 (including fees on purchasing and excluding fees on selling crypto) per calendar month. Above this amount, regular fees apply: 1.5% on Bitcoin and 2.5% on all other coins.
+If you're
+swapping
+one cryptocurrency for another—like Bitcoin to Ethereum—you don’t need to make two separate transactions anymore. Swapping lets you do it all in one go, saving you time and money. Instead of paying two full trading fees (one for selling and one for buying), you’ll just pay a single,
+discounted fee
+of around 30% off the usual trading fees!
+Just keep in mind the final fee might vary depending on the coins you’re swapping and your membership tier.
+Please note that fees are always rounded up to the nearest full cent—to a maximum of one cent—which may lead to a slight increase of the fee percentage shown in an order preview).
+The fees and cryptocurrency prices shown on the N26 app for every transaction and including a possible spread are not determined by N26 but provided by Bitpanda. N26's liability is expressly excluded for any claim or damage arising from the formation of the prices of the assets offered by Bitpanda.
+Don’t forget that, unlike many crypto trading apps, the prices in the N26 app are in Euro.
+N26 Crypto Limits
+The following limits apply to trading crypto on N26:
+A €50,000 limit on daily transactions by Personal customers
+A €100,000 limit on daily transactions by Business customers
+200 trades within 24 hours, per user
+Users can only place buy and sell orders with a minimum of €1. This applies to all coins.
+If you have some questions burning a hole in your pocket, view our Crypto page with FAQs.
+Investment plans
+We know our customers are looking for ways to streamline their investment process and minimize stress, aiming to steadily grow their wealth through regular contributions. To help our customers with this, we have now introduced Investment Plans that can be applied to any crypto asset at no additional charge
+(regular percentage fees apply based on the asset and if you are a Metal account holder).
+Users can pick the asset they want to invest in, enter the amount to invest, and enter the frequency (weekly, every 2 weeks, monthly, or every 3 months). And there is no limit on the amount of plans you attach to your crypto assets.
+We want to empower customers to concentrate on what truly matters: their objectives and strategies.
+We’ve made investing even simpler for you
+Your Investment Plans are now unified in one seamless experience, making it easier than ever to view and manage all your plans‌ — ‌whether in Crypto, Stocks, or ETFs‌ — ‌right from your N26 app.
+When setting up a new plan, you'll find Stocks, ETFs, and Crypto in one easy-to-navigate list. This streamlined setup helps you make regular contributions effortlessly and grow your wealth across different asset types, all in line with your financial goals.
+Good to know before getting started
+In order to be able to buy, sell or swap Crypto you have to have a correct, registered and valid
+Tax ID
+. In case you don’t know where to find your Tax ID or how to register it in your app, please visit our
+Support Page
+(new tab)
+.

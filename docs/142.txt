@@ -1,0 +1,47 @@
+How to add my card to my digital wallet?
+In order to make purchases at merchants who support this payment method, simply add your N26 card to your desired digital wallet.
+You can enable Google Pay, Apple Pay, Samsung Pay and Garmin Pay before your card arrives in the mail to start using your N26 account straight away but also once you have received your card and
+activated it
+(new tab)
+.
+To add your card to your wallet follow these steps:
+If you are adding your card to
+Apple pay
+or
+Google pay
+, follow this:
+Login to your N26 account, go to
+Cards
+and select the card you want to add.
+Select
+Mobile & online wallets.
+Tap on
+Set up
+the Wallet you wish to add your card to.
+Confirm your details and T&C.
+Note that you can only add your card to Google pay via the N26 app with a paired device.
+If adding your card to your
+Samsung Wallet
+or
+Garmin pay
+wallet, then you'll be able to do so directly through their respective app.
+Why can't I set up my digital wallet?
+If you are having issues to set up your digital wallet, please check the following:
+The country in which have open your N26 account is the same as your phone’s region
+The digital wallet you wish to use is available in your market.
+The Digital wallet app is installed, if not pre-installed.
+You are using a paired device
+If your card has been deactivated, then please unlock it on the N26 app.
+Check if your device is eligible.
+Apple Pay
+(new tab)
+,
+Samsung Wallet
+(new tab)
+,
+Garmin Pay
+(new tab)
+and
+Google Pay
+(new tab)
+require Android 9.0 version or higher.

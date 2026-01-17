@@ -1,0 +1,33 @@
+How to change my card limits?
+You can increase your personal card limits in the N26 mobile app on your paired device.
+Please note,
+it's not possible to increase your
+personal card
+limits
+beyond the
+maximum card limits
+you can find below. Our Customer Service is also
+not
+able to increase the maximum limits for you.
+Any change you apply to your personal card limits will be applied right away to the card you've selected.
+Card limits
+Limits for card payments in stores and online:
+30.000 € per card and per day. This applies within the monthly limit. You can adjust this daily limit in the app.
+80.000 € per month. This is a fixed amount that cannot be adjusted.
+Limits for ATM withdrawals:
+1.000 € per card and per day. This applies within the weekly limit below. You can adjust this limit in the app.
+2.500 € per week.
+For accounts opened in
+France
+, the weekly limit is 1.050 €
+For accounts opened in
+Italy
+, the weekly limit is 2.000 €
+Note:
+ATM weekly limits cannot be adjusted.
+How to adjust my card limits?
+In the home screen tap on
+Cards
+Select the card of which you want to increase the limits
+Tap on
+Limits

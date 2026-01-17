@@ -1,0 +1,14 @@
+How to save the details of a transfer recipient?
+Every time you make a transfer to a new recipient in the app (from the
+Home
+screen choose the
+Send money
+tab, followed by
+Bank Transfer
+and then “add a new recipient), some details like the recipient’s name and IBAN are automatically saved in your transfer contact list for future transfers.
+You can also delete contacts:
+iOS
+: click on the three dots to the left in order to delete the contact.
+Android
+: click on the three dots to the left in order to delete the contact.
+Keep in mind that deleting a contact entry doesn’t delete your transaction history with them

@@ -1,0 +1,32 @@
+How to use Click to Pay?
+Click to Pay is an online secure checkout method that allows you to pay without entering your card details manually, facilitating the checkout process, and avoiding fraud with just one button.
+Click to pay is now accepted by a large number of merchants.
+How to set up Click to Pay via the N26 app?
+Follow these steps to add your card to Click to Pay/create a profile.
+Login to your N26 account, go to
+Cards
+and select the card you want to add
+Tap on
+Mobile and online wallets
+Select
+Add card to Click to Pay
+Accept the privacy policy and review your information
+Now you are ready to use Click to Pay as your secure checkout method.
+How to pay with Click to Pay?
+Create an account through one of the following ways to use this payment method:
+Registering
+(new tab)
+via the N26 app OR through the
+Mastercard Portal
+(new tab)
+.
+Creating a Click to Pay profile when checking out online in the different stores.
+Upon checkout select Click to Pay as the payment method. This will transfer you to the Click to Pay website.
+Login using your email credentials and the remaining details will be automatically filled in.
+After completing the steps above for the first time, simply choose Click to Pay as checkout method and no more information will be requested for future payments.
+Is Click to Pay secure?
+Your card information is never shared with merchants and stays in the Click to Pay system. This is a secure way to pay, making it more difficult for scammers to steal your card information.
+Good to Know:
+Click to pay is not a wallet but a checkout method, thus it can only be used online and not in-store.
+Maestro cards are not compatible with Click to Pay.
+It is possible to add several cards.

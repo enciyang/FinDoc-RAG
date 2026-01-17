@@ -1,0 +1,56 @@
+Understanding Keyless authentication for your N26 account
+N26 is introducing
+Keyless
+, a new technology designed to provide a
+streamlined method
+to authenticate yourself when you want to access your account from a new device.
+What Keyless does
+Keyless uses
+biometrics
+to authenticate your identity, which is faster and more secure than traditional passwords or one-time codes (susceptible to fraud attacks and social engineering). This process securely
+associates your device with your identity
+. Once configured, Keyless will allow you to pair your device using a biometric scan.
+Keyless offers N26 customers a
+security-focused method
+for authentication. It provides a robust method for verifying your identity and accessing your account more efficiently while ensuring that no biometric data is stored.
+How Keyless aims to be secure
+Keyless employs a technology — called
+Zero-Knowledge Biometrics
+— that ensures that
+your actual biometric data itself is not stored
+. Instead, when you use Keyless, your biometric information is immediately transformed into a cryptographic key that is used to verify your identity without the need to retain your original biometric data.
+Key security aspects of Keyless include:
+Phishing-Resistant Multi-Factor Authentication:
+Keyless authenticates both the user and the device independently, offering a higher level of security against phishing attempts.
+No Storage of Biometric Data:
+The underlying technology is designed so that your actual biometric data is not stored, intended to enhance privacy.
+Account Takeover Prevention:
+By verifying your identity using biometrics, Keyless aims to prevent unauthorised account access.
+How does Keyless work
+When you use Keyless for the first time, the app will walk you through a quick setup process, and provide step-by-step guidance and tips to help you frame your face correctly. This process includes taking a selfie when prompted, which securely links your device to your identity for your account. Your device will be considered “paired”.
+To use Keyless, you will need a device with a working front camera. The device must not be tampered or rooted. - This refers to when the device (Mobile / Laptop) has been changed to remove the usual security and software limitations.
+Simply look at your camera or follow the on-screen instructions to allow the facial scan. Keyless uses the secure cryptographic key to quickly verify that it's you.
+Addressing your questions
+I do not consent to the processing of my biometric data. Do you provide another option?
+Keyless is the biometric authentication method adopted by N26 to associate your device to your account for security purposes. It’s the most convenient and secure way to access your account through a new device.
+We understand that some customers may not wish to use biometric authentication. If that’s your case, you can still access your account this way:
+How to pair or unpair my smartphone to my account?
+Are you saving the selfies I take when using Keyless?
+Your selfie is not stored anywhere.
+It’s only used to generate the cryptographic key for the verification of your identity.
+The cryptographic key derived from your selfie is stored securely on our side to enable future authentication.
+I want to revoke my consent for Keyless
+If you wish to revoke your Keyless consent, you can only do so via the mobile app:
+Initials
+>
+Security
+(under Settings) >
+Log in Faster:
+Toggle the Biometric Authentication off.
+I want to receive a copy of my selfie data.
+Given that
+Keyless is designed not to store your biometric data
+, we do not have selfie data to access, rectify, or erase.
+How does Keyless on the web app differ from the mobile app?
+We’ve added Keyless login to the N26 WebApp based on your feedback — especially for those times when you might lose your phone or access to your mobile number. This feature lets you log into your N26 WebApp using a selfie on your web device, and also allows you to contact our Support Team through the chat. This will help you get back into your account quickly and safely if your phone is lost or stolen.
+A few important things to keep in mind: certain actions — like sending money or confirming card payments — are not available from the WebApp.

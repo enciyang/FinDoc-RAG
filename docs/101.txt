@@ -1,0 +1,12 @@
+How to make transfers in foreign currencies?
+All supported currencies are now accessible through the N26 app.
+How to make a foreign currency transfer?
+From the home screen choose
+Send Money
+Next, tap the + icon at the top right corner and select
+Foreign Currency Transfer
+Select the desired currency and enter the amount you would like to send in € (it will automatically convert into the foreign currency below)
+After that, add a new recipient or select an existing one
+Finalize the transfer with your Confirmation PIN
+Note:
+We are now starting to release this feature for Business accounts across all standard and premium account types. For the moment this is only available to Business accounts with German T&C’s. Watch this space for any updates to your market.

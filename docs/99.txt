@@ -1,0 +1,69 @@
+How to make a SEPA transfer?
+You can send debit transfers to any country within the SEPA zone (if the receiving bank accepts Euros).
+Outgoing debit transfers can be made in either the N26 app or our
+web app
+(new tab)
+.
+From the
+Home
+screen choose the
+Send money
+tab
+Select a recipient from the contact list
+Enter the amount and select
+Continue
+Enter an optional reference text and select
+Continue
+Choose to send it as an
+Instant Bank Transfer
+or
+Standard Bank Transfer
+Enter your confirmation PIN or confirm it with Biometrics (FaceID or Fingerprint)
+Confirm the transfer on the review screen
+In case you are making a SEPA transfer via web app, you’ll then need to either
+Confirm
+or
+Cancel
+the transfer via
+push notification
+in the app from your
+paired device
+. Once the transfer was confirmed in the mobile app, we can't reverse it or change the recipient's details.
+How can I add a new recipient?
+From the
+Home
+screen choose the
+Send money
+tab
+On the contact list screen, simply select the
++ icon
+at the top right corner
+Select
+Bank Transfer
+to initiate a SEPA transfer
+Enter the recipient’s name and IBAN and tap Continue
+Alternatively, you can tap the camera icon to scan the name and IBAN, OR
+Scan a QR code to input the name and IBAN
+Next here, proceed like Step 4. above by entering an optional reference text
+I can’t confirm my transfer, what to do?
+Ensure that you have a stable internet connection.
+Ensure that your mobile phone has push notifications enabled. This is done through the phone settings, not in our app. Otherwise, you will see your transfer pending confirmation in the home screen.
+Ensure that you use your paired device.
+How can I download a transfer confirmation?
+Go to your
+Transactions list
+(home screen)
+Locate and select the specific debit transfer
+Scroll down to the
+Transaction Information
+and tap PDF by selecting
+Transfer Confirmation
+.
+You can also send outgoing
+SEPA transfers
+directly from your
+Spaces with assigned IBANs
+. Simply go into the Space with an assigned IBAN, select
+Send Money.
+Instant Payment notifications
+When you send money with an instant payment solution (with an Instant SEPA transfer, MoneyBeam, or Bizum (in Spain only), you’ll receive a notification as soon as the beneficiary’s bank confirms that the funds have arrived in their account. If we don’t receive this confirmation within 10 seconds, your transfer will be automatically canceled, and the money will be restored to your N26 account. This also applies to standing orders and future-dated Instant Transfers.
