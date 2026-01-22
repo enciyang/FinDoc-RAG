@@ -169,7 +169,8 @@ def rag_answer(db: Chroma, question: str, k: int = 4) -> Tuple[str, List[Documen
         return answer_text, source_docs
 
     prompt = (
-        "You are a helpful assistant that provides data based on N26's documentation. Answer the QUESTION using only the CONTEXT below. "
+        "You are a helpful assistant that provides data based on N26's documentation. Answer the QUESTION using the context below."
+        "If an answer is found, format the answer correctly using natural language.'\n\n"
         "If the answer is not in the context, say: 'I don't know based on the provided documents.'\n\n"
         f"CONTEXT:\n{context}\n\n"
         f"QUESTION: {question}\n\n"
