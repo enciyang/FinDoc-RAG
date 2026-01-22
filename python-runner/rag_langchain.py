@@ -45,7 +45,7 @@ def get_openai_client():
 OPENAI_BASE_URL = os.environ.get("OPENAI_BASE_URL", "http://localhost:1234/v1")
 OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY", "lm-studio")
 OPENAI_MODEL = os.environ.get("OPENAI_MODEL", "local-model")
-MAX_TOKENS = int(os.environ.get("MAX_NEW_TOKENS", "256"))
+MAX_TOKENS = int(os.environ.get("MAX_NEW_TOKENS", "2048"))
 ENABLE_LOCAL_GENERATION = os.environ.get("ENABLE_LOCAL_GENERATION", "1") == "1"
 OPENAI_EMBEDDING_MODEL = os.environ.get(
     "OPENAI_EMBEDDING_MODEL",
@@ -153,7 +153,7 @@ def format_docs(docs: List[Document]) -> str:
 
 
 
-def rag_answer(db: Chroma, question: str, k: int = 4) -> Tuple[str, List[Document]]:
+def rag_answer(db: Chroma, question: str, k: int = 4) -> Tuple[str, List[Document], str]:
     """Return (answer, source_docs)."""
 
     retriever = db.as_retriever(search_kwargs={"k": k})
@@ -169,9 +169,11 @@ def rag_answer(db: Chroma, question: str, k: int = 4) -> Tuple[str, List[Documen
         return answer_text, source_docs
 
     prompt = (
-        "You are a helpful assistant that provides data based on N26's documentation. Answer the QUESTION using the context below."
-        "If an answer is found, format the answer correctly using natural language.'\n\n"
-        "If the answer is not in the context, say: 'I don't know based on the provided documents.'\n\n"
+        "You are an N26 Chatbot assistant that provides data based on N26's documentation. Answer the question below using the context below. Assume any question relates to N26 where applicable."
+        "If an answer is found, format the answer correctly using natural language and be thorough, referencing examples from the provided context.'\n\n"
+        "You are free to general purpose information regarding N26, including that you are a chatbot and your purpose is to provide useful information.'\n\n"
+        "If the answer is not in the context and cannot be inferred from this prompt, say: 'I don't know based on the provided documents.'\n\n"
+        "If the the question is not relevant, say: 'I'm not sure that's on topic.'\n\n"
         f"CONTEXT:\n{context}\n\n"
         f"QUESTION: {question}\n\n"
         "ANSWER:"
@@ -188,15 +190,15 @@ def rag_answer(db: Chroma, question: str, k: int = 4) -> Tuple[str, List[Documen
             max_tokens=MAX_TOKENS,
             temperature=0.0,
         )
-        print(response)
         answer_text = response.choices[0].message.content.strip()
+        reasoning = response.choices[0].message.reasoning.strip()
         if not answer_text:
             answer_text = "I don't know based on the provided documents."
     except Exception as e:
         answer_text = f"[warn] Local generation failed: {e}"
 
 
-    return answer_text, source_docs
+    return answer_text, source_docs, reasoning
 
 
 def main() -> None:

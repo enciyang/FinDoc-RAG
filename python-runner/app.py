@@ -45,7 +45,7 @@ if user_q:
         if use_rag:
             # Pattern A: Using RAG (Retrieve + Generate)
             with st.spinner("Retrieving & Thinking..."):
-                answer, source_docs = rag_langchain.rag_answer(st.session_state.db, user_q, k=k)
+                answer, source_docs, reasoning = rag_langchain.rag_answer(st.session_state.db, user_q, k=k)
             
             st.markdown(answer)
             
@@ -67,6 +67,10 @@ if user_q:
 
                         st.markdown(f"**{i+1}. {src}** (Type: {type_}, Page: {page})")
                         st.caption(doc.page_content[:200] + "...")
+            if reasoning:
+                with st.expander("🧐 Reasoning"):
+                    st.markdown(f"Reasoning given by model:")
+                    st.caption(reasoning[:200] + "...")
                         
             # Save Record
             st.session_state.messages.append({"role": "assistant", "content": answer, "sources": source_docs})
