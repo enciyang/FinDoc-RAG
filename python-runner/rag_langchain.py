@@ -65,8 +65,7 @@ def load_documents() -> List[Document]:
             print(f"[warn] Failed to load CSV {p}: {e}")
 
     if not docs:
-        print("[error] No documents found!")
-        # return empty list to avoid crash, but RAG won't work well
+        print("[error] No documents found! Please check hasans-wet-dreams/docs/")
     else:
         print(f"[info] Loaded {len(docs)} document chunks/files total.")
 
@@ -90,13 +89,18 @@ def build_or_load_vectorstore(chunks: List[Document]) -> Chroma:
     else:
         print(f"[info] Creating new vector store in {PERSIST_DIR}")
         if not chunks:
-            raise ValueError("No documents to index! Cannot create new DB.")
-            
-        db = Chroma.from_documents(
-            documents=chunks,
-            embedding=embeddings,
-            persist_directory=PERSIST_DIR,
-        )
+            # Prevent crash if chunks is empty, but warn user
+            print("[warn] No chunks to index. Returning empty DB structure.")
+            db = Chroma(
+                embedding_function=embeddings,
+                persist_directory=PERSIST_DIR
+            )
+        else:
+            db = Chroma.from_documents(
+                documents=chunks,
+                embedding=embeddings,
+                persist_directory=PERSIST_DIR,
+            )
 
     return db
 
@@ -109,11 +113,19 @@ def format_docs(docs: List[Document]) -> str:
         page = d.metadata.get("page", None)
         row = d.metadata.get("row", None) # For CSV
         
+        # 🟢 Automatically infer file type
+        doc_type = "text"
+        if src.lower().endswith(".pdf"):
+            doc_type = "pdf"
+        elif src.lower().endswith(".csv"):
+            doc_type = "csv"
+
         loc_info = ""
         if page is not None: loc_info = f" (p.{page})"
         if row is not None: loc_info = f" (row {row})"
         
-        header = f"Source: {src}{loc_info}"
+        # 🟢 In Header, show correct Type
+        header = f"Source: {src} (Type: {doc_type}{loc_info})"
         parts.append(f"{header}\n{d.page_content}")
     return "\n\n---\n\n".join(parts)
 
@@ -199,7 +211,11 @@ def main() -> None:
     print(f"[info] Split into {len(chunks)} chunks.")
 
     # 3. Vector Store
-    db = build_or_load_vectorstore(chunks)
+    try:
+        db = build_or_load_vectorstore(chunks)
+    except Exception as e:
+        print(f"[error] Failed to initialize Vector Store: {e}")
+        return
 
     print("\n✅ RAG System Ready. Ask a question (type 'exit' to quit).\n")
 
@@ -228,4 +244,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()    """Run RAG pipeline in console mode."""
+    main()

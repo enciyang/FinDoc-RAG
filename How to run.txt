@@ -1,0 +1,6 @@
+You will need to install the new libraries. Run this in your terminal:
+pip install langchain-chroma langchain-community langchain-huggingface streamlit pypdf pytesseract chromadb sentence-transformers
+
+Then run the app:
+cd python-runner
+streamlit run app.py
