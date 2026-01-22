@@ -2,9 +2,11 @@ import streamlit as st
 from typing import List
 import rag_langchain  # Import your logic file
 from langchain_core.documents import Document
+import os
 
 st.set_page_config(page_title="RAG Group Project", page_icon="🤖", layout="wide")
-
+OPENAI_MODEL = os.environ.get("OPENAI_MODEL", "local-model")
+MAX_TOKENS = int(os.environ.get("MAX_NEW_TOKENS", "256"))
 @st.cache_resource(show_spinner=True)
 def get_db():
     docs = rag_langchain.load_documents()
@@ -25,9 +27,7 @@ st.caption("Supports: .txt, .pdf, and CSV (OCR).")
 
 with st.sidebar:
     st.header("Control Panel")
-    # === Key modification: Added RAG switch ===
     use_rag = st.toggle("Enable RAG (Retrieval)", value=True, help="Switch off to test raw LLM knowledge.")
-    
     k = st.slider("Documents to retrieve", 1, 10, 4)
     st.divider()
     st.write(f"Docs path: `{rag_langchain.DOCS_DIR}`")
@@ -76,10 +76,18 @@ if user_q:
             
             with st.spinner("Thinking (No Context)..."):
                 # Directly call the generator in rag_langchain without providing a context.
-                gen = rag_langchain.get_local_generator()
+                gen = rag_langchain.get_openai_client()
                 prompt = f"Question: {user_q}\nAnswer:" # Simple Zero-shot prompt
-                out = gen(prompt, max_new_tokens=200)
-                raw_answer = out[0].get("generated_text")
+                
+                out = gen.chat.completions.create(model=OPENAI_MODEL,
+                    messages=[
+                        {"role": "system", "content": "You are a helpful assistant."},
+                        {"role": "user", "content": prompt},
+                    ],
+                    max_tokens=MAX_TOKENS,
+                    temperature=0.3
+                )
+                raw_answer = out.choices[0].message.content
             
             st.markdown(f"**[RAG OFF] Raw LLM Answer:**\n\n{raw_answer}")
             st.warning("⚠️ This answer was generated without external knowledge.")
