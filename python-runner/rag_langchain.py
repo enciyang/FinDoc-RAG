@@ -21,7 +21,9 @@ from typing import List, Tuple
 from langchain_community.document_loaders import TextLoader, PyPDFLoader, CSVLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_chroma import Chroma
-from langchain_openai import OpenAIEmbeddings
+from langchain_openai import OpenAI
+# === 修改点 1: 引入本地 HuggingFace Embeddings ===
+from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_core.documents import Document
 
 
@@ -42,16 +44,12 @@ def get_openai_client():
     )
 
 
+# === Configuration ===
 OPENAI_BASE_URL = os.environ.get("OPENAI_BASE_URL", "http://localhost:1234/v1")
 OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY", "lm-studio")
 OPENAI_MODEL = os.environ.get("OPENAI_MODEL", "local-model")
 MAX_TOKENS = int(os.environ.get("MAX_NEW_TOKENS", "2048"))
 ENABLE_LOCAL_GENERATION = os.environ.get("ENABLE_LOCAL_GENERATION", "1") == "1"
-OPENAI_EMBEDDING_MODEL = os.environ.get(
-    "OPENAI_EMBEDDING_MODEL",
-    "text-embedding-nomic-embed-text-v1.5"
-)
-
 
 
 def load_documents() -> List[Document]:
@@ -95,14 +93,15 @@ def load_documents() -> List[Document]:
 def build_or_load_vectorstore(chunks: List[Document]) -> Chroma:
     """Builds or loads a persistent Chroma vector store."""
     
-    # Initialize Embedding Model (Local, no API key)
-    print("[info] Initializing embeddings (OpenAI-compatible)...")
-    embeddings = OpenAIEmbeddings(
-        model=OPENAI_EMBEDDING_MODEL,
-        openai_api_key=OPENAI_API_KEY,
-        openai_api_base=OPENAI_BASE_URL,
-        check_embedding_ctx_length=False,
-    )
+    # === 修改点 2: 使用本地 CPU 运行 Embeddings (稳定，不依赖服务器) ===
+    print("[info] Initializing embeddings (Local HuggingFace - Runs on CPU)...")
+    try:
+        # 下载一个小巧的模型 (all-MiniLM-L6-v2) 到本地
+        embeddings = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
+    except Exception as e:
+        print(f"\n[CRITICAL ERROR] Failed to load HuggingFace embeddings: {e}")
+        print("Tip: Run 'pip install langchain-huggingface sentence-transformers' \n")
+        raise e
 
     if os.path.exists(PERSIST_DIR) and os.listdir(PERSIST_DIR):
         print(f"[info] Loading existing vector store from {PERSIST_DIR}")
@@ -151,10 +150,8 @@ def format_docs(docs: List[Document]) -> str:
     return "\n\n---\n\n".join(parts)
 
 
-
-
 def rag_answer(db: Chroma, question: str, k: int = 4) -> Tuple[str, List[Document], str]:
-    """Return (answer, source_docs)."""
+    """Return (answer, source_docs, reasoning)."""
 
     retriever = db.as_retriever(search_kwargs={"k": k})
     source_docs = retriever.invoke(question)
@@ -166,12 +163,13 @@ def rag_answer(db: Chroma, question: str, k: int = 4) -> Tuple[str, List[Documen
 
     if not ENABLE_LOCAL_GENERATION:
         answer_text = "Answer generation is disabled. Showing retrieved context only."
-        return answer_text, source_docs
+        # 返回空的 reasoning
+        return answer_text, source_docs, ""
 
     prompt = (
         "You are an N26 Chatbot assistant that provides data based on N26's documentation. Answer the question below using the context below. Assume any question relates to N26 where applicable."
-        "If an answer is found, format the answer correctly using natural language and be thorough, referencing examples from the provided context.'\n\n"
-        "You are free to general purpose information regarding N26, including that you are a chatbot and your purpose is to provide useful information.'\n\n"
+        "If an answer is found, format the answer correctly using natural language and be thorough, referencing examples from the provided context.\n\n"
+        "You are free to general purpose information regarding N26, including that you are a chatbot and your purpose is to provide useful information.\n\n"
         "If the answer is not in the context and cannot be inferred from this prompt, say: 'I don't know based on the provided documents.'\n\n"
         "If the the question is not relevant, say: 'I'm not sure that's on topic.'\n\n"
         f"CONTEXT:\n{context}\n\n"
@@ -179,6 +177,7 @@ def rag_answer(db: Chroma, question: str, k: int = 4) -> Tuple[str, List[Documen
         "ANSWER:"
     )
 
+    reasoning = ""
     try:
         client = get_openai_client()
         response = client.chat.completions.create(
@@ -191,12 +190,19 @@ def rag_answer(db: Chroma, question: str, k: int = 4) -> Tuple[str, List[Documen
             temperature=0.0,
         )
         answer_text = response.choices[0].message.content.strip()
-        reasoning = response.choices[0].message.reasoning.strip()
+        
+        # --- 修复部分：安全获取 reasoning ---
+        try:
+            reasoning = getattr(response.choices[0].message, 'reasoning', '') or ""
+        except Exception:
+            reasoning = ""
+        # -----------------------------------
+
         if not answer_text:
             answer_text = "I don't know based on the provided documents."
+            
     except Exception as e:
         answer_text = f"[warn] Local generation failed: {e}"
-
 
     return answer_text, source_docs, reasoning
 
@@ -234,8 +240,15 @@ def main() -> None:
             break
 
         print("Thinking...")
-        answer, sources = rag_answer(db, q, k=4)
+        
+        # --- 修复部分：正确接收 3 个返回值 ---
+        answer, sources, debug_reasoning = rag_answer(db, q, k=4)
+        # -----------------------------------
+
         print(f"\n🤖 Answer:\n{answer}\n")
+        
+        if debug_reasoning:
+            print(f"🤔 Reasoning:\n{debug_reasoning}\n")
 
         if sources:
             print("📚 Top retrieved sources:")
